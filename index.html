@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><title>Ricordi d'Autore</title>
+<meta name="description" content="Restauro e colorazione di vecchie foto, ritratti e film cartoon, partecipazioni di nozze digitali. Solo su richiesta, con le tue foto.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Ricordi d'Autore · Le tue vecchie foto tornano a vivere">
+<meta property="og:description" content="Restauro e colorazione di vecchie foto, ritratti e film cartoon, partecipazioni di nozze digitali. Solo su richiesta, con le tue foto.">
+<meta property="og:url" content="https://ricordi-dautore.github.io/">
+<meta property="og:image" content="https://ricordi-dautore.github.io/img/anteprima-link.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a444b">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light;--petrolio:#0a444b;--notte:#062c31;--oro:#e8b84a;--sole:#ffc928;--bosco:#1d4a33;--ink:#0c2529}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--petrolio);color:#fff;font:400 17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Gloock,Georgia,serif;font-weight:400;line-height:1.06;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,7vw,68px)}h2{font-size:clamp(34px,5.4vw,52px)}h3{font-size:25px}p{margin:0;max-width:62ch}a{color:inherit}img,video{display:block;max-width:100%}
+section,footer{padding:clamp(52px,8vw,96px) max(5vw,18px)}.in{max-width:1160px;margin:auto}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border-radius:99px;background:var(--oro);color:var(--ink);font-weight:800;text-decoration:none}
+:focus-visible{outline:3px solid var(--oro);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+/* prima e dopo */
+.pd{position:relative;overflow:hidden;touch-action:pan-y;cursor:ew-resize;user-select:none;-webkit-user-select:none;background:#222;--x:50%}
+.pd img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;-webkit-touch-callout:none}
+.pd .d{clip-path:inset(0 calc(100% - var(--x)) 0 0)}
+.pd i{position:absolute;top:0;bottom:0;left:var(--x);width:4px;margin-left:-2px;background:var(--oro);pointer-events:none}
+.pd i::after{content:"";position:absolute;top:50%;left:50%;width:52px;height:52px;margin:-26px;border-radius:50%;background:var(--oro) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 52 52' fill='none' stroke='%230c2529' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 17l-9 9 9 9M32 17l9 9-9 9'/%3E%3C/svg%3E");box-shadow:0 4px 18px #0007}
+.pd b{position:absolute;top:14px;padding:5px 14px;border-radius:99px;font-size:15px;font-weight:800;pointer-events:none}
+.pd b.l{left:14px;background:var(--oro);color:var(--ink)}.pd b.r{right:14px;background:#0c2529e6;color:#fff}
+/* video */
+.vid{position:relative;border-radius:18px;overflow:hidden;background:#000;aspect-ratio:9/16}.vid video{width:100%;height:100%;object-fit:contain}
+.vb{display:grid;gap:10px;align-content:start}.si{justify-self:center;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:0;border-radius:99px;background:var(--oro);color:var(--ink);font:800 15px Figtree,system-ui,sans-serif;cursor:pointer;white-space:nowrap}
+#film .si{background:var(--petrolio);color:#fff;padding:0 13px;font-size:14px}@media(max-width:560px){#film .si{font-size:13px;gap:5px;padding:0 10px;max-width:100%}#film .si svg{width:15px}}
+.vid.gr{position:fixed;inset:0;z-index:40;border-radius:0;aspect-ratio:auto;max-width:none!important;width:100%;height:100%}.vid .ch{display:none}.vid.gr .ch{display:block;position:absolute;top:12px;right:12px;width:48px;height:48px;border:0;border-radius:50%;background:var(--oro);color:var(--ink);font:800 24px/1 sans-serif}
+</style></head><body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--petrolio);display:flex;align-items:center;gap:6px 22px;padding:8px max(5vw,18px)}
+nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:600;font-size:15px}nav .casa{font:400 25px Gloock,Georgia,serif;margin-right:auto;gap:7px}
+nav br{display:none}@media(max-width:560px){nav br{display:inline}nav{gap:0 13px}nav a{font-size:14px}nav .casa{font-size:17px;line-height:1.05;gap:7px}nav .m{display:none}}
+#su{padding:clamp(20px,3.5vw,44px) 0 0}#su .t{padding:0 max(5vw,18px);display:grid;gap:14px;margin-bottom:26px}
+#su p{font-size:19px}#su .pd{width:100%;aspect-ratio:3/2;max-height:82vh}
+#su .g{padding:20px max(5vw,18px) 34px;display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;background:var(--notte)}#su .g p{flex:1 1 260px;font-size:16px}
+</style>
+<nav id="menu"><a class="casa" href="#su" aria-label="Ricordi d'Autore, torna all'inizio"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#e8b84a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M6 9.5V20h12V9.5"/></svg><span>Ricordi <br>d'Autore</span></a><a href="#restauro">Restauro</a><a href="#cartoon">Cartoon</a><a href="#inviti">Nozze</a><a class="m" href="#contatti">Contatti</a></nav>
+<section id="su"><div class="t in"><h1>Le tue vecchie foto tornano a vivere</h1><p>Trascina la linea dorata col dito e guarda cosa succede.</p></div>
+<div class="pd" data-n="negozio" data-alt="Sei uomini davanti a un negozio nel 1910"></div>
+<div class="g"><p>Colfax, Stati Uniti, 1910. Via la scritta a mano e le macchie, poi i colori.</p><a class="btn" href="#restauro">Guarda le altre foto</a></div></section>
+
+<style>
+#restauro{background:#fff;color:var(--ink)}#restauro .due{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,5vw,64px);align-items:center}
+#restauro .pd{border-radius:18px;width:100%}#quale{display:grid;gap:16px}#quale p:last-of-type{font-size:19px}
+.mini{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:8px 0}.mini button{padding:0;border:0;border-radius:10px;overflow:hidden;aspect-ratio:4/5;background:#ddd;cursor:pointer;outline-offset:2px}
+.mini img{width:100%;height:100%;object-fit:cover}.mini [aria-pressed=true]{outline:4px solid var(--oro)}
+#video{background:#d3e6e3;color:var(--ink)}#film{display:grid;grid-template-columns:minmax(0,1fr) repeat(2,minmax(0,270px));gap:20px clamp(16px,3vw,36px);align-items:center}#film div:first-child{display:grid;gap:12px}
+@media(max-width:760px){#restauro .due{grid-template-columns:minmax(0,1fr)}#film{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}#film div:first-child{grid-column:1/-1}}
+</style>
+<section id="restauro"><div class="in"><div class="due"><div class="pd" id="grande" data-n="nonna" data-alt="Nonna con la cuffia bianca"></div>
+<div id="quale"><h2>Restauro e colorazione</h2><p>Foto graffiate, strappate, sbiadite o in bianco e nero. Scegline una e trascina la linea.</p><div class="mini" id="mini"></div><h3 id="nome">Nonna col libro</h3><p id="cosa">Il viso era scuro e macchiato. Ora si vede ruga per ruga.</p></div></div>
+</div></section>
+<section id="video"><div class="in"><div id="film"><div><h2>Guarda i video</h2><p>Due raccolte con foto tutte diverse. Alza il volume.</p></div>
+<div class="vid"><video controls playsinline preload="metadata" poster="img/v-restauro-2.jpg" src="video/restauro-2.mp4" aria-label="Video restauro, undici foto"></video></div>
+<div class="vid"><video controls playsinline preload="metadata" poster="img/v-restauro-1.jpg" src="video/restauro-1.mp4" aria-label="Video restauro, prima raccolta"></video></div></div></div></section>
+
+<style>
+#cartoon{background:#5b2450}#pose-sez{background:var(--sole);color:var(--ink)}#cartoon .due{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}#cartoon .due>div:first-child{display:grid;gap:16px}
+#cartoon .pd{border-radius:18px;--oro:#fff}#cartoon .pd b.l{background:#e4432d;color:#fff}
+#pose{display:flex;gap:14px;overflow-x:auto;overscroll-behavior-x:none;scroll-snap-type:x mandatory;margin:22px calc(-1*max(5vw,18px)) 0;padding:0 max(5vw,18px) 14px;scroll-padding-inline:max(5vw,18px)}
+#pose figure{flex:0 0 min(78%,420px);margin:0;scroll-snap-align:start;scroll-snap-stop:always}#pose figure:last-child{scroll-snap-align:end}#pose img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top;border-radius:16px}#pose figcaption{font:400 21px Gloock,Georgia,serif;margin-top:10px}
+.bt{display:flex;gap:10px;justify-content:space-between;align-items:end}.bt h2{font-size:clamp(31px,5.4vw,52px)}.bt button:disabled{opacity:.28;cursor:default}.bt span{display:flex;gap:8px;flex:none}.bt button{width:48px;height:48px;border-radius:50%;border:0;background:var(--ink);color:#fff;font-size:22px;cursor:pointer}
+#storia{margin-top:clamp(44px,6vw,76px)}#storia .testo{display:grid;gap:14px}#storia small{font-size:15px}#storia .si{background:var(--ink);color:#fff}
+#coppie{display:flex;justify-content:safe center;gap:16px;overflow-x:auto;overscroll-behavior-x:none;scroll-snap-type:x mandatory;margin:24px calc(-1*max(5vw,18px)) 0;padding:0 max(5vw,18px) 6px;scroll-padding-inline:max(5vw,18px)}
+#coppie figure{flex:0 0 min(84%,460px);margin:0;scroll-snap-align:start;scroll-snap-stop:always}#coppie figure:last-child{scroll-snap-align:end}#coppie .vid{aspect-ratio:4/5}#coppie figcaption{font:400 22px Gloock,Georgia,serif;margin-bottom:10px}
+#cambia{display:flex;margin:16px auto 0;align-items:center;gap:10px;min-height:48px;padding:0 20px;border:2px solid var(--ink);border-radius:99px;background:none;color:var(--ink);font:800 16px Figtree,system-ui,sans-serif;cursor:pointer}#cambia[hidden]{display:none}
+#tifo .vb{padding-bottom:16px}#tifo{margin-top:clamp(44px,6vw,76px);background:#0c2a8a;color:#fff;border-radius:24px;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,320px);align-items:center}#tifo>div:first-child{padding:clamp(26px,5vw,56px);display:grid;gap:14px}#tifo .vid{border-radius:0}
+@media(max-width:760px){#cartoon .due,#tifo{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="cartoon"><div class="in"><div class="due"><div><h2>La tua foto diventa cartoon</h2><p>Tu, la tua coppia, i tuoi amici: restate riconoscibili, ma disegnati. Anche una foto antica, come questi tre ragazzi dell'Ottocento.</p></div>
+<div class="pd" data-n="cartoon" data-l="Cartoon" data-r="Foto" data-alt="Tre amici con i cappelli alti"></div></div>
+</div></section>
+<section id="pose-sez"><div class="in"><div class="bt"><h2>Da una foto,<br>tante pose</h2><span><button id="ind" aria-label="Posa precedente">‹</button><button id="ava" aria-label="Posa successiva">›</button></span></div>
+<div id="pose" tabindex="0" aria-label="Pose cartoon"></div>
+<div id="storia"><div class="testo"><h2>Le tue nozze in un film cartoon</h2><p>La foto vera si trasforma e la storia va avanti: gli anelli, il bacio, il brindisi, il primo ballo. Anche i momenti che nessuno ha fotografato.</p></div><div id="coppie" tabindex="0" aria-label="Due film cartoon"><figure><figcaption>Giulia e Marco</figcaption><div class="vid"><video controls playsinline preload="metadata" poster="img/v-sposi.jpg" src="video/sposi-cartoon.mp4" aria-label="Film cartoon di Giulia e Marco"></video></div></figure><figure><figcaption>Fabrizio e Raffaella</figcaption><div class="vid"><video controls playsinline preload="metadata" poster="img/v-noi.jpg" src="inviti/catalogo/film.mp4" aria-label="Film cartoon di Fabrizio e Raffaella"></video></div></figure></div>
+<button id="cambia">Guarda l'altra coppia <span aria-hidden="true">→</span></button><p style="margin-top:16px"><small>Giulia e Marco: foto d'esempio, nomi di fantasia.</small></p></div>
+<div id="tifo"><div><h2>E se fai il tifo…</h2><p>Esulti, ti disperi, te la prendi con l'arbitro. Il tuo cartoon con i colori della tua squadra, in video da mandare agli amici.</p></div><div class="vid"><video controls playsinline preload="metadata" poster="img/v-tifosi.jpg" src="video/tifosi-cartoon.mp4" aria-label="Video tifoso cartoon"></video></div></div></div></section>
+
+<style>
+#inviti{background:var(--bosco)}#inviti .due{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(28px,6vw,80px);align-items:center}#inviti .due>div:last-child{display:grid;gap:18px}
+#inviti ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}#inviti li{padding:13px 0;border-top:1px solid #ffffff40}#inviti li strong{display:block;font-size:18px}
+#inviti .l{display:flex;flex-wrap:wrap;gap:12px}#inviti .b2{background:none;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+@media(max-width:760px){#inviti .due{grid-template-columns:minmax(0,1fr)}#inviti .due>div:last-child{order:-1}#inviti .vid{max-width:330px;margin:auto;width:100%}#tifo .vid{border-radius:0}}
+@media(max-width:400px){#inviti ul{gap:0 16px}}
+</style>
+<section id="inviti"><div class="in due"><div class="vid"><video controls playsinline preload="metadata" poster="img/v-inviti.jpg" src="video/partecipazione-digitale.mp4" aria-label="Video partecipazione digitale"></video></div>
+<div><h2>Partecipazioni di nozze digitali</h2><p>Gli invitati toccano un link sul telefono e trovano tutto il vostro giorno.</p>
+<ul><li><strong>Nomi e data</strong>con conto alla rovescia</li><li><strong>Film cartoon</strong>dentro l'invito</li><li><strong>Mappa</strong>per arrivare senza perdersi</li><li><strong>Presenze</strong>confermate su WhatsApp</li><li><strong>Il tuo tavolo</strong>si trova scrivendo il nome</li><li><strong>Lista nozze</strong>con i regali già scelti</li></ul>
+<div class="l"><a class="btn" href="#apri-invito">Apri un invito di esempio</a><a class="btn b2" href="#apri-catalogo">Vedi il catalogo</a></div></div></div></section>
+
+<style>
+#contatti{background:var(--petrolio)}#contatti ol{list-style:none;margin:34px 0 44px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px clamp(20px,4vw,56px)}#contatti li{border-top:4px solid var(--oro);padding-top:16px;display:grid;gap:6px;align-content:start}
+#chi{background:#fff;color:var(--ink);border-radius:24px;padding:clamp(26px,5vw,56px);display:grid;gap:14px}#wa{display:flex;flex-wrap:wrap;gap:10px}#wa a{display:inline-flex;align-items:center;min-height:50px;padding:0 20px;border-radius:99px;background:#0f7a43;color:#fff;font-weight:800;text-decoration:none}#chi .fb{justify-self:start;display:inline-flex;align-items:center;min-height:50px;padding:0 20px;border-radius:99px;border:2px solid #1660c9;color:#1253b0;font-weight:800;text-decoration:none}#chi h3{margin-top:10px}#chi small{font-size:15px;color:#4c6165}
+footer{background:var(--notte);padding-block:34px;font-size:14px}footer p{max-width:90ch}footer .su{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:18px;padding:0 18px;border-radius:99px;border:1.5px solid #ffffff66;text-decoration:none;font-weight:600;font-size:15px}footer p+p{margin-top:10px;color:#c3d6d8}
+@media(max-width:700px){#contatti ol{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="contatti"><div class="in"><h2>Come funziona</h2><ol><li><h3>Mi mandi la tua foto</h3><p>Va bene anche rovinata, sfocata o in bianco e nero.</p></li><li><h3>Ti mostro una bozza</h3><p>Confronto ogni viso con la foto originale e la guardiamo insieme.</p></li><li><h3>Ricevi il lavoro finito</h3><p>Lo guardi sul telefono o in TV, lo stampi, lo regali.</p></li></ol>
+<div id="chi"><h2>Lavoro solo su richiesta</h2><p>Creo tutto partendo dalle foto che mi affidi tu. Quelle che vedi qui sono esempi e non sono in vendita.</p><h3>Scrivimi su WhatsApp: cosa ti serve?</h3><div id="wa"><a href="https://wa.me/393384338033?text=Ciao%20Fabrizio%2C%20ti%20scrivo%20dal%20tuo%20sito%3A%20vorrei%20restaurare%20una%20foto." target="_blank" rel="noopener">Restauro foto</a><a href="https://wa.me/393384338033?text=Ciao%20Fabrizio%2C%20ti%20scrivo%20dal%20tuo%20sito%3A%20vorrei%20un%20cartoon%20o%20un%20film%20dalle%20mie%20foto." target="_blank" rel="noopener">Cartoon o film</a><a href="https://wa.me/393384338033?text=Ciao%20Fabrizio%2C%20ti%20scrivo%20dal%20tuo%20sito%3A%20mi%20interessa%20una%20partecipazione%20digitale." target="_blank" rel="noopener">Partecipazioni</a><a href="https://wa.me/393384338033?text=Ciao%20Fabrizio%2C%20ti%20scrivo%20dal%20tuo%20sito%20per%20questo%20motivo%3A%20" target="_blank" rel="noopener">Altro</a></div><p><strong>338 433 8033</strong>, solo messaggi: alle chiamate da numeri che non conosco non rispondo.</p><small>Dimmi il motivo nel messaggio, così so che non è pubblicità.</small><a class="fb" href="https://www.facebook.com/profile.php?id=100086577156216" target="_blank" rel="noopener">Il mio profilo Facebook</a></div></div></section>
+<footer><div class="in"><p>Ricordi d'Autore, di Fabrizio. Restauro foto, cartoon e partecipazioni digitali. Lavori realizzati con l'aiuto dell'intelligenza artificiale.</p><p>Foto d'archivio restaurate e colorate. Originali: Steve Shook (CC BY 2.0), Fortepan 85561 (CC BY-SA 3.0), Jacob Olie, George Jackman / State Library of Queensland, Fylkesarkivet i Vestland, Ionel Lagaillarde (Unsplash), Wikimedia Commons. Sposi del film cartoon: foto di David Guerrero (Pexels).</p><a class="su" href="#su"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg>Torna in cima</a></div></footer>
+
+<style>
+#demo{position:fixed;inset:0;z-index:20;background:var(--notte);display:flex;flex-direction:column}#demo[hidden]{display:none}
+#demo div{display:flex;justify-content:space-between;gap:8px;padding:8px 12px}#demo button{min-height:46px;padding:0 18px;border:0;border-radius:99px;background:var(--oro);color:var(--ink);font:800 15px Figtree,system-ui,sans-serif;cursor:pointer}
+#demo #cat{background:none;color:#fff;box-shadow:inset 0 0 0 2px #fff}#demo [hidden]{display:none}#demo iframe{flex:1;width:100%;border:0;background:#fcf1d4}
+</style>
+<div id="demo" role="dialog" aria-modal="true" aria-label="Partecipazione di esempio" hidden><div><button id="torna">‹ Torna al sito</button><button id="cat" hidden>Tutti gli stili</button></div></div>
+<script>{
+const $=s=>document.querySelector(s),R={negozio:1400/933,mamma:1000/1537,famiglia:1000/1146,nonna:2/3,nave:2/3,sposi:1000/1325,spiaggia:1400/931,cartoon:1000/1497};
+const fill=(e,n,alt)=>{e.style.aspectRatio=e.closest('#su')?'':R[n];e.innerHTML=`<img src="img/${n}-prima.jpg" alt="${alt}, prima"><img class="d" src="img/${n}-dopo.jpg" alt="${alt}, dopo"><i></i><b class="l">${e.dataset.l||'Dopo'}</b><b class="r">${e.dataset.r||'Prima'}</b>`};
+const set=(e,v)=>{v=Math.max(0,Math.min(100,v));e.v=v;e.style.setProperty('--x',v+'%');e.setAttribute('aria-valuenow',Math.round(v));e.querySelector('.l').style.opacity=v<18?0:1;e.querySelector('.r').style.opacity=v>82?0:1};
+for(const e of document.querySelectorAll('.pd')){
+ fill(e,e.dataset.n,e.dataset.alt);e.tabIndex=0;e.setAttribute('role','slider');e.setAttribute('aria-label','Confronto prima e dopo');e.setAttribute('aria-valuemin',0);e.setAttribute('aria-valuemax',100);set(e,50);
+ const at=p=>{const r=e.getBoundingClientRect();set(e,(p.clientX-r.left)/r.width*100)};let on=false;
+ e.addEventListener('pointerdown',p=>{on=true;e.setPointerCapture(p.pointerId);at(p)});e.addEventListener('pointermove',p=>{if(on)at(p)});
+ for(const k of['pointerup','pointercancel'])e.addEventListener(k,()=>on=false);
+ e.addEventListener('keydown',k=>{const d={ArrowLeft:-5,ArrowRight:5}[k.key];if(d){k.preventDefault();set(e,e.v+d)}});
+}
+const F=[['nonna','Nonna col libro','Il viso era scuro e macchiato. Ora si vede ruga per ruga.'],['mamma','Mamma e figlio','Centinaia di graffi cancellati, e lo scialle di nuovo a colori.'],['famiglia','Famiglia al completo','Mangiata dalla muffa: nove volti recuperati, uno per uno.'],['nave','Signora sulla nave','Una foto a colori diventata blu. Sono tornati i colori di quel giorno.'],['sposi','Sposi ingialliti','Lei era quasi svanita. Eccoli di nuovo insieme.'],['spiaggia','Amici in spiaggia','Ingiallita e sbiadita. È tornato anche il mare.']];
+$('#mini').innerHTML=F.map((f,i)=>`<button data-i="${i}" aria-pressed="${!i}" aria-label="${f[1]}"><img src="img/${f[0]}-dopo.jpg" alt="" loading="lazy"></button>`).join('');
+$('#mini').addEventListener('click',c=>{const b=c.target.closest('button');if(!b)return;const f=F[b.dataset.i],g=$('#grande');fill(g,f[0],f[1]);set(g,50);$('#nome').textContent=f[1];$('#cosa').textContent=f[2];
+ for(const x of $('#mini').children)x.setAttribute('aria-pressed',x===b);const r=g.getBoundingClientRect();if(r.top<40||r.top>innerHeight*.6)scrollTo({top:scrollY+r.top-70,behavior:'smooth'})});
+const P=$('#pose');P.innerHTML=[['posa0','La foto vera'],['posa1','Eccoli in cartoon'],['posa2','Un bacio'],['posa3','Mano nella mano'],['posa4','Tenerezza'],['posa5','Brindiamo a noi!']].map(p=>`<figure><img src="img/${p[0]}.jpg" alt="Sposi: ${p[1]}" loading="lazy"><figcaption>${p[1]}</figcaption></figure>`).join('');
+const go=d=>P.scrollBy({left:d*(P.firstElementChild.offsetWidth+14),behavior:'smooth'});$('#ind').onclick=()=>go(-1);$('#ava').onclick=()=>go(1);
+const fine=()=>P.scrollWidth-P.clientWidth,stato=()=>{$('#ind').disabled=P.scrollLeft<4;$('#ava').disabled=P.scrollLeft>fine()-4};P.addEventListener('scroll',stato,{passive:true});addEventListener('resize',stato);stato();
+let tx=0,ty=0;P.addEventListener('touchstart',t=>{tx=t.touches[0].clientX;ty=t.touches[0].clientY},{passive:true});
+P.addEventListener('touchmove',t=>{const x=t.touches[0].clientX-tx,y=t.touches[0].clientY-ty;if(t.cancelable&&Math.abs(x)>Math.abs(y)&&((x<0&&P.scrollLeft>=fine()-2)||(x>0&&P.scrollLeft<=1)))t.preventDefault()},{passive:false});
+P.addEventListener('keydown',k=>{const d={ArrowLeft:-1,ArrowRight:1}[k.key];if(d){k.preventDefault();go(d)}});
+for(const a of document.querySelectorAll('a[href="#su"]'))a.addEventListener('click',c=>{c.preventDefault();scrollTo({top:0,behavior:'smooth'})});
+// scorrimento che si ferma ai bordi
+const bordi=e=>{let x0=0,y0=0;e.addEventListener('touchstart',t=>{x0=t.touches[0].clientX;y0=t.touches[0].clientY},{passive:true});e.addEventListener('touchmove',t=>{const x=t.touches[0].clientX-x0,y=t.touches[0].clientY-y0,m=e.scrollWidth-e.clientWidth;if(t.cancelable&&Math.abs(x)>Math.abs(y)&&((x<0&&e.scrollLeft>=m-2)||(x>0&&e.scrollLeft<=1)))t.preventDefault()},{passive:false})};
+const C=$('#coppie'),K=$('#cambia'),largo=()=>C.scrollWidth-C.clientWidth;let destra=false;bordi(C);
+const segna=()=>{K.hidden=largo()<8;const d=C.scrollLeft>largo()/2;if(d!==destra){destra=d;K.innerHTML=d?'<span aria-hidden="true">←</span> Torna alla prima coppia':'Guarda l\'altra coppia <span aria-hidden="true">→</span>'}};
+K.onclick=()=>C.scrollTo({left:destra?0:largo(),behavior:'smooth'});C.addEventListener('scroll',segna,{passive:true});addEventListener('resize',segna);segna();
+const D=$('#demo'),U={'#apri-invito':'inviti/invito/index.html','#apri-catalogo':'inviti/catalogo/index.html'};let da=0;
+const apri=u=>{D.querySelector('iframe')?.remove();const f=document.createElement('iframe');f.title='Partecipazione di esempio';f.allow='autoplay; fullscreen; clipboard-write';f.allowFullscreen=true;f.src=u;D.append(f)};
+const chiudi=()=>{if(D.hidden)return;D.hidden=true;D.querySelector('iframe')?.remove();document.documentElement.style.overflow='';$('#cat').hidden=true;scrollTo({top:da,behavior:'instant'})};
+const mostra=h=>{if(!D.hidden)return;da=scrollY;D.hidden=false;document.documentElement.style.overflow='hidden';document.querySelectorAll('video').forEach(v=>v.pause());apri(U[h]);$('#torna').focus({preventScroll:true})};
+document.addEventListener('click',c=>{const a=c.target.closest('a');if(a&&U[a.getAttribute('href')]){c.preventDefault();mostra(a.getAttribute('href'))}});
+$('#torna').onclick=chiudi;$('#cat').onclick=()=>{$('#cat').hidden=true;apri(U['#apri-catalogo'])};addEventListener('keydown',k=>{if(k.key==='Escape')chiudi()});
+addEventListener('message',m=>{const f=D.querySelector('iframe');if(f&&m.source===f.contentWindow&&m.data?.vetrina)$('#cat').hidden=m.data.vetrina!=='stile'});
+const V=[...document.querySelectorAll('video')];const ICO='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>';
+for(const v of V){const b=v.parentElement,w=document.createElement('div'),s=document.createElement('button'),x=document.createElement('button');w.className='vb';b.replaceWith(w);w.append(b,s);s.className='si';s.innerHTML=ICO+'Schermo intero';x.className='ch';x.textContent='×';x.setAttribute('aria-label','Chiudi');b.append(x);
+ const fuori=()=>{b.classList.remove('gr');document.documentElement.style.overflow='';v.pause()};x.onclick=fuori;addEventListener('keydown',k=>{if(k.key==='Escape'&&b.classList.contains('gr'))fuori()});
+ const dentro=()=>{b.classList.add('gr');document.documentElement.style.overflow='hidden'};
+ s.onclick=()=>{v.play().catch(()=>{});if(v.requestFullscreen)v.requestFullscreen().catch(dentro);else try{v.webkitEnterFullscreen()}catch(e){dentro()}}}
+for(const v of V)v.addEventListener('play',()=>V.forEach(o=>o!==v&&o.pause()));
+}</script></body></html>
