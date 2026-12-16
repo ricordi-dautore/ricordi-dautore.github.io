@@ -35,18 +35,21 @@ section,footer{padding:clamp(52px,8vw,96px) max(5vw,18px)}.in{max-width:1160px;m
 .vid{position:relative;border-radius:18px;overflow:hidden;background:#000;aspect-ratio:9/16}.vid video{width:100%;height:100%;object-fit:contain}
 .vb{display:grid;gap:10px;align-content:start}.si{justify-self:center;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:0;border-radius:99px;background:var(--oro);color:var(--ink);font:800 15px Figtree,system-ui,sans-serif;cursor:pointer;white-space:nowrap}
 #film .si{background:var(--petrolio);color:#fff;padding:0 13px;font-size:14px}@media(max-width:560px){#film .si{font-size:13px;gap:5px;padding:0 10px;max-width:100%}#film .si svg{width:15px}}
-.vid.gr{position:fixed;inset:0;z-index:40;border-radius:0;aspect-ratio:auto;max-width:none!important;width:100%;height:100%}.vid .ch{display:none}.vid.gr .ch{display:block;position:absolute;top:12px;right:12px;width:48px;height:48px;border:0;border-radius:50%;background:var(--oro);color:var(--ink);font:800 24px/1 sans-serif}
+.vid.gr{position:fixed;inset:0;z-index:40;border-radius:0;aspect-ratio:auto;max-width:none!important;width:100%;height:100%}.vid .pl{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;background:none;cursor:pointer;display:grid;place-items:center}.vid .pl svg{width:68px;height:68px;filter:drop-shadow(0 3px 10px #0008)}.vid.on .pl svg{display:none}.vid .pl:focus-visible{outline-offset:-5px}
+.vid .tempo{position:absolute;left:12px;right:12px;bottom:4px;width:calc(100% - 24px);height:30px;margin:0;accent-color:var(--oro);opacity:.85;cursor:pointer}.vid .tempo[hidden]{display:none}
+.vid .ch{display:none}.vid.gr .ch{display:block;position:absolute;top:12px;right:12px;width:48px;height:48px;border:0;border-radius:50%;background:var(--oro);color:var(--ink);font:800 24px/1 sans-serif}
 </style></head><body>
 
 <style>
 nav{position:sticky;top:0;z-index:5;background:var(--petrolio);display:flex;align-items:center;gap:6px 22px;padding:8px max(5vw,18px)}
 nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:600;font-size:15px}nav .casa{font:400 25px Gloock,Georgia,serif;margin-right:auto;gap:7px}
-nav br{display:none}@media(max-width:560px){nav br{display:inline}nav{gap:0 13px}nav a{font-size:14px}nav .casa{font-size:17px;line-height:1.05;gap:7px}nav .m{display:none}}
+nav br{display:none}@media(max-width:560px){nav br{display:inline}nav{gap:0 10px}nav a{font-size:13px}nav .casa{font-size:17px;line-height:1.05;gap:7px}}
+@media(max-width:383px){nav .casa{font-size:15px!important;gap:5px!important}nav .casa svg{width:16px}}
 #su{padding:clamp(20px,3.5vw,44px) 0 0}#su .t{padding:0 max(5vw,18px);display:grid;gap:14px;margin-bottom:26px}
 #su p{font-size:19px}#su .pd{width:100%;aspect-ratio:3/2;max-height:82vh}
 #su .g{padding:20px max(5vw,18px) 34px;display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;background:var(--notte)}#su .g p{flex:1 1 260px;font-size:16px}
 </style>
-<nav id="menu"><a class="casa" href="#su" aria-label="Ricordi d'Autore, torna all'inizio"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#e8b84a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M6 9.5V20h12V9.5"/></svg><span>Ricordi <br>d'Autore</span></a><a href="#restauro">Restauro</a><a href="#cartoon">Cartoon</a><a href="#inviti">Nozze</a><a class="m" href="#contatti">Contatti</a></nav>
+<nav id="menu"><a class="casa" href="#su" aria-label="Ricordi d'Autore, torna all'inizio"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#e8b84a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M6 9.5V20h12V9.5"/></svg><span>Ricordi <br>d'Autore</span></a><a href="#restauro">Restauro</a><a href="#cartoon">Cartoon</a><a href="#inviti">Nozze</a><a href="#contatti">Contatti</a></nav>
 <section id="su"><div class="t in"><h1>Le tue vecchie foto tornano a vivere</h1><p>Trascina la linea dorata col dito e guarda cosa succede.</p></div>
 <div class="pd" data-n="negozio" data-alt="Sei uomini davanti a un negozio nel 1910"></div>
 <div class="g"><p>Colfax, Stati Uniti, 1910. Via la scritta a mano e le macchie, poi i colori.</p><a class="btn" href="#restauro">Guarda le altre foto</a></div></section>
@@ -63,8 +66,8 @@ nav br{display:none}@media(max-width:560px){nav br{display:inline}nav{gap:0 13px
 <div id="quale"><h2>Restauro e colorazione</h2><p>Foto graffiate, strappate, sbiadite o in bianco e nero. Scegline una e trascina la linea.</p><div class="mini" id="mini"></div><h3 id="nome">Nonna col libro</h3><p id="cosa">Il viso era scuro e macchiato. Ora si vede ruga per ruga.</p></div></div>
 </div></section>
 <section id="video"><div class="in"><div id="film"><div><h2>Guarda i video</h2><p>Due raccolte con foto tutte diverse. Alza il volume.</p></div>
-<div class="vid"><video controls playsinline preload="metadata" poster="img/v-restauro-2.jpg" src="video/restauro-2.mp4" aria-label="Video restauro, undici foto"></video></div>
-<div class="vid"><video controls playsinline preload="metadata" poster="img/v-restauro-1.jpg" src="video/restauro-1.mp4" aria-label="Video restauro, prima raccolta"></video></div></div></div></section>
+<div class="vid"><video playsinline preload="metadata" poster="img/v-restauro-2.jpg" src="video/restauro-2.mp4" aria-label="Video restauro, undici foto"></video></div>
+<div class="vid"><video playsinline preload="metadata" poster="img/v-restauro-1.jpg" src="video/restauro-1.mp4" aria-label="Video restauro, prima raccolta"></video></div></div></div></section>
 
 <style>
 #cartoon{background:#5b2450}#pose-sez{background:var(--sole);color:var(--ink)}#cartoon .due{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}#cartoon .due>div:first-child{display:grid;gap:16px}
@@ -84,9 +87,9 @@ nav br{display:none}@media(max-width:560px){nav br{display:inline}nav{gap:0 13px
 </div></section>
 <section id="pose-sez"><div class="in"><div class="bt"><h2>Da una foto,<br>tante pose</h2><span><button id="ind" aria-label="Posa precedente">‹</button><button id="ava" aria-label="Posa successiva">›</button></span></div>
 <div id="pose" tabindex="0" aria-label="Pose cartoon"></div>
-<div id="storia"><div class="testo"><h2>Le tue nozze in un film cartoon</h2><p>La foto vera si trasforma e la storia va avanti: gli anelli, il bacio, il brindisi, il primo ballo. Anche i momenti che nessuno ha fotografato.</p></div><div id="coppie" tabindex="0" aria-label="Due film cartoon"><figure><figcaption>Giulia e Marco</figcaption><div class="vid"><video controls playsinline preload="metadata" poster="img/v-sposi.jpg" src="video/sposi-cartoon.mp4" aria-label="Film cartoon di Giulia e Marco"></video></div></figure><figure><figcaption>Fabrizio e Raffaella</figcaption><div class="vid"><video controls playsinline preload="metadata" poster="img/v-noi.jpg" src="inviti/catalogo/film.mp4" aria-label="Film cartoon di Fabrizio e Raffaella"></video></div></figure></div>
+<div id="storia"><div class="testo"><h2>Le tue nozze in un film cartoon</h2><p>La foto vera si trasforma e la storia va avanti: gli anelli, il bacio, il brindisi, il primo ballo. Anche i momenti che nessuno ha fotografato.</p></div><div id="coppie" tabindex="0" aria-label="Due film cartoon"><figure><figcaption>Giulia e Marco</figcaption><div class="vid"><video playsinline preload="metadata" poster="img/v-sposi.jpg" src="video/sposi-cartoon.mp4" aria-label="Film cartoon di Giulia e Marco"></video></div></figure><figure><figcaption>Fabrizio e Raffaella</figcaption><div class="vid"><video playsinline preload="metadata" poster="img/v-noi.jpg" src="inviti/catalogo/film.mp4" aria-label="Film cartoon di Fabrizio e Raffaella"></video></div></figure></div>
 <button id="cambia">Guarda l'altra coppia <span aria-hidden="true">→</span></button><p style="margin-top:16px"><small>Giulia e Marco: foto d'esempio, nomi di fantasia.</small></p></div>
-<div id="tifo"><div><h2>E se fai il tifo…</h2><p>Esulti, ti disperi, te la prendi con l'arbitro. Il tuo cartoon con i colori della tua squadra, in video da mandare agli amici.</p></div><div class="vid"><video controls playsinline preload="metadata" poster="img/v-tifosi.jpg" src="video/tifosi-cartoon.mp4" aria-label="Video tifoso cartoon"></video></div></div></div></section>
+<div id="tifo"><div><h2>E se fai il tifo…</h2><p>Esulti, ti disperi, te la prendi con l'arbitro. Il tuo cartoon con i colori della tua squadra, in video da mandare agli amici.</p></div><div class="vid"><video playsinline preload="metadata" poster="img/v-tifosi.jpg" src="video/tifosi-cartoon.mp4" aria-label="Video tifoso cartoon"></video></div></div></div></section>
 
 <style>
 #inviti{background:var(--bosco)}#inviti .due{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(28px,6vw,80px);align-items:center}#inviti .due>div:last-child{display:grid;gap:18px}
@@ -95,7 +98,7 @@ nav br{display:none}@media(max-width:560px){nav br{display:inline}nav{gap:0 13px
 @media(max-width:760px){#inviti .due{grid-template-columns:minmax(0,1fr)}#inviti .due>div:last-child{order:-1}#inviti .vid{max-width:330px;margin:auto;width:100%}#tifo .vid{border-radius:0}}
 @media(max-width:400px){#inviti ul{gap:0 16px}}
 </style>
-<section id="inviti"><div class="in due"><div class="vid"><video controls playsinline preload="metadata" poster="img/v-inviti.jpg" src="video/partecipazione-digitale.mp4" aria-label="Video partecipazione digitale"></video></div>
+<section id="inviti"><div class="in due"><div class="vid"><video playsinline preload="metadata" poster="img/v-inviti.jpg" src="video/partecipazione-digitale.mp4" aria-label="Video partecipazione digitale"></video></div>
 <div><h2>Partecipazioni di nozze digitali</h2><p>Gli invitati toccano un link sul telefono e trovano tutto il vostro giorno.</p>
 <ul><li><strong>Nomi e data</strong>con conto alla rovescia</li><li><strong>Film cartoon</strong>dentro l'invito</li><li><strong>Mappa</strong>per arrivare senza perdersi</li><li><strong>Presenze</strong>confermate su WhatsApp</li><li><strong>Il tuo tavolo</strong>si trova scrivendo il nome</li><li><strong>Lista nozze</strong>con i regali già scelti</li></ul>
 <div class="l"><a class="btn" href="#apri-invito">Apri un invito di esempio</a><a class="btn b2" href="#apri-catalogo">Vedi il catalogo</a></div></div></div></section>
@@ -151,7 +154,12 @@ document.addEventListener('click',c=>{const a=c.target.closest('a');if(a&&U[a.ge
 $('#torna').onclick=chiudi;$('#cat').onclick=()=>{$('#cat').hidden=true;apri(U['#apri-catalogo'])};addEventListener('keydown',k=>{if(k.key==='Escape')chiudi()});
 addEventListener('message',m=>{const f=D.querySelector('iframe');if(f&&m.source===f.contentWindow&&m.data?.vetrina)$('#cat').hidden=m.data.vetrina!=='stile'});
 const V=[...document.querySelectorAll('video')];const ICO='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>';
-for(const v of V){const b=v.parentElement,w=document.createElement('div'),s=document.createElement('button'),x=document.createElement('button');w.className='vb';b.replaceWith(w);w.append(b,s);s.className='si';s.innerHTML=ICO+'Schermo intero';x.className='ch';x.textContent='×';x.setAttribute('aria-label','Chiudi');b.append(x);
+for(const v of V){const b=v.parentElement,w=document.createElement('div'),s=document.createElement('button'),x=document.createElement('button');w.className='vb';b.replaceWith(w);w.append(b,s);const a=document.createElement('button'),t=document.createElement('input');a.className='pl';a.setAttribute('aria-label','Avvia o ferma: '+v.getAttribute('aria-label'));a.innerHTML='<svg viewBox="0 0 68 68" aria-hidden="true"><circle cx="34" cy="34" r="34" fill="#e8b84a"/><path d="M27 20v28l23-14z" fill="#0c2529"/></svg>';
+ t.type='range';t.className='tempo';t.min=0;t.max=1000;t.value=0;t.step=1;t.hidden=true;t.setAttribute('aria-label','Avanti e indietro nel video');b.append(a,t);
+ a.onclick=()=>{v.paused?v.play().catch(()=>{}):v.pause()};v.addEventListener('play',()=>{b.classList.add('on');t.hidden=false});v.addEventListener('pause',()=>b.classList.remove('on'));
+ let tocca=false;t.addEventListener('input',()=>{tocca=true;if(v.duration)v.currentTime=t.value/1000*v.duration});t.addEventListener('change',()=>tocca=false);v.addEventListener('timeupdate',()=>{if(!tocca&&v.duration)t.value=v.currentTime/v.duration*1000});
+ const com=()=>{v.controls=document.fullscreenElement===v};document.addEventListener('fullscreenchange',com);v.addEventListener('webkitbeginfullscreen',()=>v.controls=true);v.addEventListener('webkitendfullscreen',()=>v.controls=false);
+ s.className='si';s.innerHTML=ICO+'Schermo intero';x.className='ch';x.textContent='×';x.setAttribute('aria-label','Chiudi');b.append(x);
  const fuori=()=>{b.classList.remove('gr');document.documentElement.style.overflow='';v.pause()};x.onclick=fuori;addEventListener('keydown',k=>{if(k.key==='Escape'&&b.classList.contains('gr'))fuori()});
  const dentro=()=>{b.classList.add('gr');document.documentElement.style.overflow='hidden'};
  s.onclick=()=>{v.play().catch(()=>{});if(v.requestFullscreen)v.requestFullscreen().catch(dentro);else try{v.webkitEnterFullscreen()}catch(e){dentro()}}}
